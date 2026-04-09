@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>BuyBloom - Your One-Place Shopping Destination</title>
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+        body {
+            background-color: #f5f0e8;
+            color: #2d2010;
+            font-family: Georgia, 'Times New Roman', serif;
+            min-height: 100vh;
+        }
+
+        .whpage {
+            display: grid;
+            grid-template-rows: auto auto 1fr auto;
+            grid-template-columns: 240px 1fr;
+           grid-template-areas:
+              "header  header"
+              "sale    sale"
+              "sidebar products"
+              "footer  footer";
+            min-height: 100vh;
+        }
+
+        .header {
+            grid-area: header;
+            width: 100%;
+            background: #ffffff;
+            border-bottom: 3px solid #ede6d6;
+            padding: 0 48px;
+            height: 82px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            box-shadow: 0 2px 16px rgba(60,30,10,0.12);
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo-group {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+            line-height: 1;
+        }
+
+        .brand {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #3b2a1a;
+            letter-spacing: -0.5px;
+        }
+
+        .brand-highlight {
+            color: #e8602c;
+        }
+
+        .tagline {
+            font-size: 0.62rem;
+            font-weight: 600;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            color: #8a7060;
+            margin-top: 3px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .header-nav {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .header-nav a {
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: #7a5c3e;
+            padding: 7px 14px;
+            border-radius: 8px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .header-nav a:hover {
+            background: #f5f0e8;
+            color: #e8602c;
+        }
+
+        .btn-cart {
+            background: #e8602c;
+            color: #ffffff;
+            padding: 8px 20px;
+            border-radius: 999px;
+            margin-left: 8px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .btn-cart:hover {
+            background: #f4845a;
+            color: #ffffff;
+        }
+
+        .sale {
+            grid-area: sale;
+            background-color: #4a8c3f;
+            padding: 11px 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 14px;
+            overflow: hidden;
+        }
+
+        .sale-pill {
+            background: #e8602c;
+            color: #ffffff;
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 999px;
+            flex-shrink: 0;
+            box-shadow: 0 2px 8px rgba(232,96,44,0.4);
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .sale-pill-white {
+            background: #ffffff;
+            color: #4a8c3f;
+            font-size: 0.68rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 999px;
+            flex-shrink: 0;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .sale-marquee {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: #f5f0e8;
+            white-space: nowrap;
+            overflow: hidden;
+            flex: 1;
+        }
+
+        .sale-marquee marquee {
+            display: block;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+            background: #ffffff;
+            border-right: 2px solid #ede6d6;
+            padding: 30px 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 2px;
+        }
+
+        .sidebar-label {
+            font-size: 0.6rem;
+            font-weight: 800;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: #8a7060;
+            margin-bottom: 14px;
+            padding-bottom: 10px;
+            border-bottom: 2px dashed #ede6d6;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .sidebar a {
+            text-decoration: none;
+            color: #7a5c3e;
+            font-size: 0.91rem;
+            font-weight: 600;
+            padding: 10px 14px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            border: 1.5px solid transparent;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .sidebar a:hover {
+            background: #fff5f0;
+            border-color: rgba(232,96,44,0.2);
+            color: #e8602c;
+            padding-left: 18px;
+        }
+
+        .sidebar-badge {
+            margin-top: auto;
+            background-color: #fff5f0;
+            border: 1.5px solid rgba(232,96,44,0.25);
+            border-radius: 12px;
+            padding: 16px 14px;
+            text-align: center;
+        }
+
+        .badge-emoji { font-size: 1.8rem; }
+
+        .sidebar-badge p {
+            font-size: 0.76rem;
+            color: #7a5c3e;
+            margin-top: 6px;
+            line-height: 1.5;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+        }
+
+        .badge-highlight { color: #e8602c; }
+
+        .products-area {
+            grid-area: products;
+            padding: 28px 32px;
+            background: #f5f0e8;
+        }
+
+        .area-heading {
+            font-family: Georgia, 'Times New Roman', serif;
+            font-size: 1.35rem;
+            font-weight: 700;
+            color: #3b2a1a;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .leaf {
+            color: #4a8c3f;
+            font-size: 1.1rem;
+        }
+
+        .area-heading::after {
+            content: '';
+            flex: 1;
+            height: 2px;
+            background-color: #ede6d6;
+            border-radius: 999px;
+        }
+
+        iframe {
+            width: 100%;
+            height: calc(100vh - 82px - 48px - 80px);
+            border: none;
+            border-radius: 18px;
+            background: #ffffff;
+            box-shadow:
+                0 0 0 2px #ede6d6,
+                0 12px 40px rgba(60,30,10,0.12);
+        }
+        .footer {
+            grid-area: footer;
+            background-color: #3b2a1a;
+            color: #f5f0e8;
+            text-align: center;
+            padding: 18px 48px;
+            font-family: Verdana, Geneva, Tahoma, sans-serif;
+            font-size: 0.78rem;
+            letter-spacing: 1px;
+        }
+
+        .footer a {
+          color: #e8602c;
+          text-decoration: none;
+          margin: 0 8px;
+        }
+
+          .footer a:hover {
+         color: #f4845a;
+        }
+
+    </style>
+</head>
+<body>
+<div class="whpage">
+
+    <div class="header">
+        <div class="logo-group">
+            <div class="logo-text">
+                <div class="brand">buy<em class="brand-highlight">bloom</em></div>
+                <div class="tagline">Your one-place shopping destination</div>
+            </div>
+        </div>
+        <nav class="header-nav">
+            <a href="bsub.html">Home</a>
+            <a href="#">Deals</a>
+            <a href="#">Track Order</a>
+            <a href="#" class="btn-cart">🛒 Cart</a>
+        </nav>
+    </div>
+
+    <div class="sale">
+        <div class="sale-pill">🔥 Hot Deal</div>
+        <div class="sale-marquee">
+            <marquee behavior="scroll" direction="left" scrollamount="6">
+                🌸 LIMITED TIME SALE — Flat 50% OFF on Everything — Shop Now Before the Offer Ends! — 🌿 Free Shipping on orders above ₹499 — 🌸 LIMITED TIME SALE — Flat 50% OFF on Everything
+            </marquee>
+        </div>
+        <div class="sale-pill-white">Ends Soon ⏳</div>
+    </div>
+
+    <div class="sidebar">
+        <div class="sidebar-label">Categories</div>
+        <a href="6bsub.html" target="contentFrame">🏠 All Categories</a>
+        <a href="6elec.html" target="contentFrame">💻 Electronics</a>
+        <a href="6cloth.html" target="contentFrame">👗 Clothing</a>
+        <a href="6homeapp.html" target="contentFrame">🏡 Home Appliances</a>
+        <a href="6.books.html" target="contentFrame">📚 Books</a>
+
+        <div class="sidebar-badge">
+            <div class="badge-emoji">🌿</div>
+            <p>New arrivals every week!<br><strong class="badge-highlight">Check back often.</strong></p>
+        </div>
+    </div>
+
+    <div class="products-area">
+        <div class="area-heading">
+            <div class="leaf">🌸</div> Featured Products
+        </div>
+        <iframe name="contentFrame"></iframe>
+    </div>
+    <div class="footer">
+      <p>© 2026 BuyBloom — Your One-Place Shopping Destination</p>
+      <p>
+        <a href="#">Privacy Policy</a> |
+        <a href="#">Terms of Service</a> |
+        <a href="#">Contact Us</a>
+      </p>
+</div>
+
+</div>
+</body>
+</html>

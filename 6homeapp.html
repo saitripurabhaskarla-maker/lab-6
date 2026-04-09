@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>homeapp</title>
+<STYLE>
+.whpage{
+   display: grid;
+    grid-template-rows:auto auto 1fr auto;
+     grid-template-columns:300px 1fr;
+    grid-template-areas:
+     "header header"
+     "sale sale"
+    "sidebar products"
+    "footer footer";
+    padding:10px; 
+     gap:20px;
+     height: 100vh;  
+
+}
+.products{
+     
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 20px;
+  grid-area:"products";
+}
+
+.card{
+    background-color: white;
+    width: 350px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    background-color:  #220C10;
+    color: whitesmoke;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: white;
+    
+}
+
+.card h3{
+    margin: 10px 0;
+}
+
+.card p{
+    font-size: 14px;
+}
+
+.card button{
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color:black;
+}
+ </STYLE>
+</head>
+<body>
+    <h3> HOME APPLIENCES </h3>
+  <div class="products">
+    <div class="card">
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/in/rs7hcg8543b1hl/energylabel/in-energylabel-product-rs7hcg8543b1hl-550601472?$Q90_1920_1280_F_PNG$" >
+            <h3>Samsung fridge-1050$</h3>
+            <p><i>The Samsung 615L Convertible 5-in-1 Side by Side Refrigerator RS7HCG8543B1 offers exceptional versatility with its innovative convertible compartments that seamlessly adapt to your storage needs. Its sleek black finish, spacious capacity, and advanced cooling technology make it a powerful and stylish centerpiece for any modern kitchen.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQEozBnTtbU2EhO3uZSJZXGi92NDzuTCeglz1ceahCVTw3z7UDpZ5-C20LpPV9QkMhJ-ZQqPxa7PCPwCpIheyqKk-_vA1dvZxKlI_Or6as8286F08MPpPPjnNosY2gNxMRViPtLHg&usqp=CAc" >
+            <h3>LG Washing Machine-500$</h3>
+            <p><i>LG 12 Kg, 5 Star, AI Direct Drive Technology, Wi-Fi, Steam Fully Automatic Front-Loading Washing Machine (FHP1412Z5O, Intelligent & Convenient Fabric Care, Allergy Care, Remote Control, Onyx Black)</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://bansiwalastores.com/cdn/shop/products/SA165_1_720x.jpg?v=1674993388" >
+            <h3> LLOYD-120$</h3>
+            <p><i>Lloyd 1.5 Ton 5 Star Split Inverter AC - White (GLS18I5FWRBW, Copper Condenser) one of the most bought ac worldwide</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://m.media-amazon.com/images/I/513r-ytcqDL._SX679_.jpg" >
+            <h3> PHILLIPS AIRFRYER-100$</h3>
+            <p><i>PHILIPS Air Fryer NA231/00 with touch panel, uses up to 90% less fat, 1700W, 6.2 Liter, with Rapid Air Technology (Black),Cooking window, Extra Large</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+        </div>
+    
+</body>
+</html>

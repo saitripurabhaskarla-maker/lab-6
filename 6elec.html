@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>electronics</title>
+<STYLE>
+.whpage{
+   display: grid;
+    grid-template-rows:auto auto 1fr auto;
+     grid-template-columns:300px 1fr;
+    grid-template-areas:
+     "header header"
+     "sale sale"
+    "sidebar products"
+    "footer footer";
+    padding:10px; 
+     gap:20px;
+     height: 100vh;  
+
+}
+.products{
+     
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 20px;
+  grid-area:"products";
+}
+
+.card{
+    background-color: white;
+    width: 350px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    background-color:  #220C10;
+    color: whitesmoke;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: white;
+    
+}
+
+.card h3{
+    margin: 10px 0;
+}
+
+.card p{
+    font-size: 14px;
+}
+
+.card button{
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color:black;
+}
+ </STYLE>
+</head>
+<body>
+    <div class="products">
+
+          <div class="card">
+            <img src="https://sm.pcmag.com/pcmag_me/photo/default/macbook-6_hgfm.jpg" >
+            <h3>MACBOOK-1200$ </h3>
+            <p><i>Gorgeous, thin build. Weighs less than 2 pounds. Retina Display. 11 hours of battery life. Excellent-sounding speakers. Available in four colours including Rose Gold.</i></p>
+             <input type="button" value="BUY NOW  ">   
+          </div>
+
+          <div class="card">
+            <img src="https://in-files.apjonlinecdn.com/landingpages/npi/hp-victus-15-laptop/intel/images/w100_slide2_v2.png" >
+            <h3>VICTUS-800$</h3>
+            <p><i>1 SuperSpeed USB Type-C 5Gbps signaling rate (DisplayPort 1.4, HP Sleep and Charge).SuperSpeed USB Type-A 5Gbps signaling rate (HP Sleep and Charge). SuperSpeed USB Type-A 5Gbps signaling rate.Combo Audio Jack.Ethernet Port.HDMI 2.1</i></p>
+             <input type="button" value="BUY NOW  ">   
+          </div>
+
+          <div class="card">
+            <img src="https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/321153_0_v_qNmbyGs.png?updatedAt=1771480692513" >
+            <h3>GOOGLE PIXEL 10a-540$</h3>
+            <p><i>The Google Pixel 10a is a mid-range smartphone developed by Google and released in 2026. It features a 6.3-inch display, Tensor G4 processor, and a 5,100 mAh battery for long usage. The phone also includes a 48 MP camera and promises up to seven years of Android and security updates</i></p>
+             <input type="button" value="BUY NOW  ">   
+          </div>
+
+          <div class="card">
+            <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17e-202603_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25jbWVsOURFT0gza1k1TGxwSGZhK1ZHRmtOUDZOUmFjTVBJRTNCUkg4STJLQnRMVE5YYjRuTDc2R3h1N2NzTVd2a053QUJZYS9YK0p1eUkxV3htdUo5OElyMi9OVElSaGhFQU81TzlESzdqc1M" >
+            <h3>Iphone-17e</h3>
+            <p><i>The Apple iPhone 17e is expected to be an affordable model in Apple’s iPhone 17 series.
+            It may include a powerful processor, improved camera, and better battery performance.
+            The phone is likely to run the latest iOS 19 with new features and security updates.</i></p>
+             <input type="button" value="PRE BOOK">   
+          </div>
+    </div>
+</body>
+</html>

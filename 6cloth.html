@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>colthing</title>
+    <STYLE>
+.whpage{
+   display: grid;
+    grid-template-rows:auto auto 1fr auto;
+     grid-template-columns:300px 1fr;
+    grid-template-areas:
+     "header header"
+     "sale sale"
+    "sidebar products"
+    "footer footer";
+    padding:10px; 
+     gap:20px;
+     height: 100vh;  
+
+}
+.products{
+     
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 20px;
+  grid-area:"products";
+}
+
+.card{
+    background-color: white;
+    width: 350px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    background-color:  #220C10;
+    color: whitesmoke;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: white;
+    
+}
+
+.card h3{
+    margin: 10px 0;
+}
+
+.card p{
+    font-size: 14px;
+}
+
+.card button{
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color:black;
+}
+</style>
+</head>
+<body>
+    <h3> CLOTHS </h3>
+    <div class="products">
+        <div class="card">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSpZfqSVbx83R6wNtI-ghYNuOGteceY8fUwfhA86zsvH78lFk4TiMgTFvWXIjzI3C7xZjpCu2v3fkhy4xjE7-YPH6DIKdNoVXX8HGbUwaDbklEL0A-uCx5p" >
+            <h3>maxi waist dress-20$</h3>
+            <p><i>The rich brown gown cascades elegantly to the floor, its warm earthy tones radiating timeless sophistication. Its flowing silhouette and deep chocolate hue make it a stunning choice for any formal occasion.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQPvuy31DFM3jseyIYvtqS-7cQWYb-gTAQQxKOadKC8v5UhIYR_KsV8tmsyy19vJgeOvfdO6nLjzQkpB1YSoFApjn-i5WCFt9pWfr2LsTf2CjXXnTSypfXJ2MU" >
+            <h3>violet anarkali-10$</h3>
+            <p><i>The violet Anarkali suit flows gracefully with its long, flared silhouette, exuding an air of regal elegance and feminine charm. Its rich purple hue, adorned with intricate embroidery and delicate embellishments, makes it a breathtaking ensemble perfect for festive celebrations and special occasions.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQVzWtJrqkCKnwMNS3xFedPdol2ggycMlEaEkXLbdKWiYr5_iYYQzq2w-g46H-5scLkob1iq6FfnypsJZDIFPf_zRm_V2P0xSnJSpT_IXN_" >
+            <h3>H&M Loose Fit Sweatshirt(XXL)-10$</h3>
+            <p><i>The oversized XXL H&M t-shirt drapes effortlessly with a relaxed, loose fit that blends casual comfort with effortless street-style cool. Its roomy silhouette makes it a versatile wardrobe staple, perfect for a laid-back everyday look when paired with jeans or joggers.</i></p>
+             <input type="button" value="BUY NOW  ">
+
+          </div>
+
+          <div class="card">
+            <img src="https://imagescdn.louisphilippe.com/img/app/product/3/39686980-14022783.jpg?auto=format&w=390" >
+            <h3>FORMALS MEN-54$</h3>
+            <p><i>Indulge in the sophistication of Louis Philippe`s brown slim-fit shirt, an impeccable choice for formal events. Crafted from a blend of cotton and polyester, it offers breathable comfort while maintaining a polished appearance. </i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+    </div>
+</body>
+</html>

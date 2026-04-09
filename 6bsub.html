@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <title>bsub</title>
+    <style>
+
+.whpage{
+   display: grid;
+    grid-template-rows:auto auto 1fr auto;
+     grid-template-columns:300px 1fr;
+    grid-template-areas:
+     "header header"
+     "sale sale"
+    "sidebar products"
+    "footer footer";
+    padding:10px; 
+     gap:20px;
+     height: 100vh;  
+
+}
+.products{
+     
+  display: grid;
+  grid-template-columns:repeat(3,1fr);
+  gap: 20px;
+  grid-area:"products";
+}
+
+.card{
+    background-color: white;
+    width: 350px;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    background-color:#220C10;
+    color: whitesmoke;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 8px;
+    background-color: white;
+    
+}
+
+.card h3{
+    margin: 10px 0;
+}
+
+.card p{
+    font-size: 14px;
+}
+
+.card button{
+    margin-top: 10px;
+    padding: 8px 15px;
+    border: none;
+    background-color: black;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.card button:hover{
+    background-color:black;
+}
+</style>
+<body>
+         <h3> ALL CATEGORIES </h3>
+        <div class="products">
+            
+          <div class="card">
+            <img src="https://sm.pcmag.com/pcmag_me/photo/default/macbook-6_hgfm.jpg" >
+            <h3>MACBOOK-1200$ </h3>
+            <p><i>Gorgeous, thin build. Weighs less than 2 pounds. Retina Display. 11 hours of battery life. Excellent-sounding speakers. Available in four colours including Rose Gold.</i></p>
+             <input type="button" value="BUY NOW  ">   
+          </div>
+
+          <div class="card">
+            <img src="https://in-files.apjonlinecdn.com/landingpages/npi/hp-victus-15-laptop/intel/images/w100_slide2_v2.png" >
+            <h3>VICTUS-800$</h3>
+            <p><i>1 SuperSpeed USB Type-C 5Gbps signaling rate (DisplayPort 1.4, HP Sleep and Charge).SuperSpeed USB Type-A 5Gbps signaling rate (HP Sleep and Charge). SuperSpeed USB Type-A 5Gbps signaling rate.Combo Audio Jack.Ethernet Port.HDMI 2.1</i></p>
+             <input type="button" value="BUY NOW  ">   
+          </div>
+
+          <div class="card">
+            <img src="https://media-ik.croma.com/prod/https://media.tatacroma.com/Croma%20Assets/Communication/Mobiles/Images/321153_0_v_qNmbyGs.png?updatedAt=1771480692513" >
+            <h3>GOOGLE PIXEL 10a-540$</h3>
+            <p><i>The Google Pixel 10a is a mid-range smartphone developed by Google and released in 2026. It features a 6.3-inch display, Tensor G4 processor, and a 5,100 mAh battery for long usage. The phone also includes a 48 MP camera and promises up to seven years of Android and security updates</i></p>
+             <input type="button" value="BUY NOW  ">   
+          </div>
+
+          <div class="card">
+            <img src="https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-card-40-17e-202603_FMT_WHH?wid=508&hei=472&fmt=p-jpg&qlt=95&.v=WVVFRzUzVk1oblJhbW9PbGNSU25jbWVsOURFT0gza1k1TGxwSGZhK1ZHRmtOUDZOUmFjTVBJRTNCUkg4STJLQnRMVE5YYjRuTDc2R3h1N2NzTVd2a053QUJZYS9YK0p1eUkxV3htdUo5OElyMi9OVElSaGhFQU81TzlESzdqc1M" >
+            <h3>Iphone-17e</h3>
+            <p><i>The Apple iPhone 17e is expected to be an affordable model in Apple’s iPhone 17 series.
+            It may include a powerful processor, improved camera, and better battery performance.
+            The phone is likely to run the latest iOS 19 with new features and security updates.</i></p>
+             <input type="button" value="PRE BOOK">   
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSpZfqSVbx83R6wNtI-ghYNuOGteceY8fUwfhA86zsvH78lFk4TiMgTFvWXIjzI3C7xZjpCu2v3fkhy4xjE7-YPH6DIKdNoVXX8HGbUwaDbklEL0A-uCx5p" >
+            <h3>maxi waist dress-20$</h3>
+            <p><i>The rich brown gown cascades elegantly to the floor, its warm earthy tones radiating timeless sophistication. Its flowing silhouette and deep chocolate hue make it a stunning choice for any formal occasion.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQPvuy31DFM3jseyIYvtqS-7cQWYb-gTAQQxKOadKC8v5UhIYR_KsV8tmsyy19vJgeOvfdO6nLjzQkpB1YSoFApjn-i5WCFt9pWfr2LsTf2CjXXnTSypfXJ2MU" >
+            <h3>violet anarkali-10$</h3>
+            <p><i>The violet Anarkali suit flows gracefully with its long, flared silhouette, exuding an air of regal elegance and feminine charm. Its rich purple hue, adorned with intricate embroidery and delicate embellishments, makes it a breathtaking ensemble perfect for festive celebrations and special occasions.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQVzWtJrqkCKnwMNS3xFedPdol2ggycMlEaEkXLbdKWiYr5_iYYQzq2w-g46H-5scLkob1iq6FfnypsJZDIFPf_zRm_V2P0xSnJSpT_IXN_" >
+            <h3>H&M Loose Fit Sweatshirt(XXL)-10$</h3>
+            <p><i>The oversized XXL H&M t-shirt drapes effortlessly with a relaxed, loose fit that blends casual comfort with effortless street-style cool. Its roomy silhouette makes it a versatile wardrobe staple, perfect for a laid-back everyday look when paired with jeans or joggers.</i></p>
+             <input type="button" value="BUY NOW  ">
+
+          </div>
+
+          <div class="card">
+            <img src="https://imagescdn.louisphilippe.com/img/app/product/3/39686980-14022783.jpg?auto=format&w=390" >
+            <h3>FORMALS MEN-54$</h3>
+            <p><i>Indulge in the sophistication of Louis Philippe`s brown slim-fit shirt, an impeccable choice for formal events. Crafted from a blend of cotton and polyester, it offers breathable comfort while maintaining a polished appearance. </i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://images.samsung.com/is/image/samsung/p6pim/in/rs7hcg8543b1hl/energylabel/in-energylabel-product-rs7hcg8543b1hl-550601472?$Q90_1920_1280_F_PNG$" >
+            <h3>Samsung fridge-1050$</h3>
+            <p><i>The Samsung 615L Convertible 5-in-1 Side by Side Refrigerator RS7HCG8543B1 offers exceptional versatility with its innovative convertible compartments that seamlessly adapt to your storage needs. Its sleek black finish, spacious capacity, and advanced cooling technology make it a powerful and stylish centerpiece for any modern kitchen.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQEozBnTtbU2EhO3uZSJZXGi92NDzuTCeglz1ceahCVTw3z7UDpZ5-C20LpPV9QkMhJ-ZQqPxa7PCPwCpIheyqKk-_vA1dvZxKlI_Or6as8286F08MPpPPjnNosY2gNxMRViPtLHg&usqp=CAc" >
+            <h3>LG Washing Machine-500$</h3>
+            <p><i>LG 12 Kg, 5 Star, AI Direct Drive Technology, Wi-Fi, Steam Fully Automatic Front-Loading Washing Machine (FHP1412Z5O, Intelligent & Convenient Fabric Care, Allergy Care, Remote Control, Onyx Black)</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://bansiwalastores.com/cdn/shop/products/SA165_1_720x.jpg?v=1674993388" >
+            <h3> LLOYD-120$</h3>
+            <p><i>Lloyd 1.5 Ton 5 Star Split Inverter AC - White (GLS18I5FWRBW, Copper Condenser) one of the most bought ac worldwide</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://m.media-amazon.com/images/I/513r-ytcqDL._SX679_.jpg" >
+            <h3> PHILLIPS AIRFRYER-100$</h3>
+            <p><i>PHILIPS Air Fryer NA231/00 with touch panel, uses up to 90% less fat, 1700W, 6.2 Liter, with Rapid Air Technology (Black),Cooking window, Extra Large</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ40AV5yVudHFOmN8OEPPTbYihhHkixRyKzYg&s" >
+            <h3> A GOOD GIRL GUIDE TO MURDER-10$</h3>
+            <p><i>The New York Times No.1 Bestselling Ya Crime Thriller That Everyone Is Talking About! The Winner Of The British Book Award's Children's Book Of The Year 2020 Shortlisted For The Waterstones Children's Book Prize 2020 The Case Is Closed.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://gyaanstore.com/cdn/shop/files/combo_dad9c2a4-5877-427e-9c77-b41b496b7e12.png?v=1757578205&width=1946" >
+            <h3> Lily Bloom Series BOOKS -40$</h3>
+            <p><i>Colleen Hoover's It Ends With Us and It Starts With Us form a deeply emotional duology that takes readers on a raw, heart-wrenching journey of love, resilience, and the courage to start over. Through Lily Bloom's compelling story, Hoover masterfully explores the complexities of difficult relationships, self-worth, and the bittersweet beauty of new beginnings.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+
+          <div class="card">
+            <img src="https://5.imimg.com/data5/SELLER/Default/2023/1/ZG/UM/EB/146863476/wings-of-fire-an-autobiography-500x500.png" >
+            <h3> WINGS OF FIRE -10$</h3>
+            <p><i>Wings of Fire is the iconic autobiography of Dr. A.P.J. Abdul Kalam, co-written with Arun Tiwari, that chronicles his extraordinary journey from a modest fishing village in Rameswaram to becoming one of India's greatest scientists and the nation's President. The book is a deeply inspiring account of perseverance, passion, and patriotism, tracing his pivotal role in India's space and missile programs while offering timeless life lessons on dreaming big, overcoming obstacles, and dedicating oneself to a greater purpose.</i></p>
+             <input type="button" value="BUY NOW  ">
+          </div>
+        </div>
+
+    </div>
+</body>
+</html>
